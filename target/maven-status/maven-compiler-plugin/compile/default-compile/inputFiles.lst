@@ -3,6 +3,8 @@
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/core/DriverManager.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/StringUtil.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/JsonUtil.java
+/Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/BrowserType.java
+/Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/evennumber.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/enums/MessageTypes.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/core/BaseTestCase.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/core/Reporter.java
@@ -10,13 +12,18 @@
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/pages/homePage.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/core/TestListner.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/pages/productPage.java
+/Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/Constants.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/AsserttionService.java
+/Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/CodingStandardsDemo.java
+/Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/DefineCon.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/RetryListener.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/pages/loginPage.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/RobotUtility.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/pages/orderPage.java
+/Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/Person.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/core/WaitService.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/components/TeamPodTab.java
+/Users/sishukla/Downloads/Task/src/main/java/com/task/automation/core/Practice.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/util/ScreenshotUtility.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/core/ConfigurationManager.java
 /Users/sishukla/Downloads/Task/src/main/java/com/task/automation/stepDefinition/LoginStepsLibrary.java

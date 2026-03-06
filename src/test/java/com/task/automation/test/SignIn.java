@@ -63,7 +63,7 @@ import org.openqa.selenium.Proxy;
 import org.openqa.selenium.TakesScreenshot;
 
 public class SignIn extends BaseTestCase {
-	//SignInPage sip = new SignInPage(driver);
+    //SignInPage sip = new SignInPage(driver);
 
 //	@Test(description="Login with valid credentials")
 //	public void verifyLoginWithValidCreds() throws InterruptedException {
@@ -75,29 +75,29 @@ public class SignIn extends BaseTestCase {
 //		assertEquals(driver.getCurrentUrl(),"");
 //	}
 
-	//write a test in selenium java to open a url and validate the title
-	@Test(description = "Verify functionality to Create a new user")
-	public void verifyCreateNewUser() throws Exception {
-		ExtentReport.extentlog = ExtentReport.extentreport.createTest("verifyCreateNewUser",
-				"Verify functionality to Create a new user");
-		SignInPage sip = new SignInPage(driver);
-		sip.launchPage();
-		sip.createNewButtonClickIsDisplayed();
-		sip.createNewUser();
-		assertEquals(true, sip.createNewButton.isEnabled());
-	}
+    //write a test in selenium java to open a url and validate the title
+    @Test(description = "Verify functionality to Create a new user")
+    public void verifyCreateNewUser() throws Exception {
+        ExtentReport.extentlog = ExtentReport.extentreport.createTest("verifyCreateNewUser",
+                "Verify functionality to Create a new user");
+        SignInPage sip = new SignInPage(driver);
+        sip.launchPage();
+        sip.createNewButtonClickIsDisplayed();
+        sip.createNewUser();
+        assertEquals(true, sip.createNewButton.isEnabled());
+    }
 
 
-	@Test(description = "Verify functionality to Create a new user")
-	public void verifyCreateNewUserWithValid() throws Exception {
-		ExtentReport.extentlog = ExtentReport.extentreport.createTest("verifyCreateNewUser",
-				"Verify functionality to Create a new user");
-		SignInPage sip = new SignInPage(driver);
-		sip.launchPage();
-		sip.createNewButtonClickIsDisplayed();
-		sip.createNewUser();
-		assertEquals(true, sip.createNewButton.isEnabled());	
-	}
+    @Test(description = "Verify functionality to Create a new user")
+    public void verifyCreateNewUserWithValid() throws Exception {
+        ExtentReport.extentlog = ExtentReport.extentreport.createTest("verifyCreateNewUser",
+                "Verify functionality to Create a new user");
+        SignInPage sip = new SignInPage(driver);
+        sip.launchPage();
+        sip.createNewButtonClickIsDisplayed();
+        sip.createNewUser();
+        assertEquals(true, sip.createNewButton.isEnabled());
+    }
 //	@Test(description="Verify functionality to Create a new user")
 //	public void verifyCreateNewUserWithInValidUsername() throws InterruptedException, IOException, ParseException {
 //		ExtentReport.extentlog = ExtentReport.extentreport.startTest("verifyCreateNewUser",
@@ -243,7 +243,7 @@ public class SignIn extends BaseTestCase {
 //		signInPage.username.getText();
 //		signInPage.errorInvalidUsernameOrPassword.getAttribute("name");
 //		Thread.sleep(5000);
-	// }
+    // }
 //	
 //
 //	@Test(description = "Verify Login error message with invalid username",priority=2,groups="RegressionTest")

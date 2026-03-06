@@ -1,0 +1,9 @@
+.idea/
+*.iml
+target/
+.DS_Store
+results/
+test-output/
+.settings/
+debug.log
+test.log
